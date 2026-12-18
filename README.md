@@ -1,4 +1,1 @@
-- 👋 Hi, I’m @GeoffreyBl
-- 👀 I’m interested in Web development (FRONT/BACK/FULLSTACK)
-- 🌱 Discovered so far : HTML / CSS / JS / PHP / MYSQL / ANGULAR / SYMFONY / JQUERY / BOOTSTRAP / C#
-- 📫 How to reach me geoffrey@blairvacq.com
+
